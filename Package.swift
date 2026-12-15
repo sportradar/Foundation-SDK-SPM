@@ -10,7 +10,7 @@ let package = Package(
     .library(name: "FoundationLogging", targets: [ "FoundationLogging" ]),
   ],
   targets: [
-    .binaryTarget(name: "FoundationAuth", url: "https://github.com/sportradar/Foundation-SDK-SPM/releases/download/1.0.13/FoundationAuth.xcframework.zip", checksum: "dd4e4ee9c8a60a98578688d72ab48d34a921e6fe1e51c97a826287b1b87ed113"),
-    .binaryTarget(name: "FoundationLogging", url: "https://github.com/sportradar/Foundation-SDK-SPM/releases/download/1.0.13/FoundationLogging.xcframework.zip", checksum: "5f017780fbe747db229f9575f036f5241dfa2aa6951fe3138b3e467735491113"),
+    .binaryTarget(name: "FoundationAuth", url: "https://github.com/sportradar/Foundation-SDK-SPM/releases/download/1.0.14/FoundationAuth.xcframework.zip", checksum: "259693c6e2f9e61c5674c002b2c5c35888cd127e5095df974db7187fbc413384"),
+    .binaryTarget(name: "FoundationLogging", url: "https://github.com/sportradar/Foundation-SDK-SPM/releases/download/1.0.14/FoundationLogging.xcframework.zip", checksum: "1c7671cfff963a687ad90788f7623e6aadcc3b3a2692405b3c42df09ebefd49f"),
   ]
 )
